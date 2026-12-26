@@ -330,26 +330,26 @@ const MACRO: MacroRow[] = [
 type CryptoRow = [string, string, string, number, number, number];
 
 const CRYPTO: CryptoRow[] = [
-  ['BTCUSD', 'Bitcoin', '비트코인', 49551, 5.10616, 997.19],
-  ['ETHUSD', 'Ethereum', '이더리움', 1567.91, 2.4619, 191.81],
-  ['XRPUSD', 'XRP', '리플', 0.815763, 5.3792, 52],
-  ['BNBUSD', 'BNB', '바이낸스 코인', 464.81, 2.53658, 61.13],
-  ['SOLUSD', 'Solana', '솔라나', 61.53, 4.10601, 36.71],
-  ['DOGEUSD', 'Dogecoin', '도지코인', 0.050213, 0.85225, 7.89],
-  ['ADAUSD', 'Cardano', '카르다노', 0.131486, 3.07087, 4.95],
-  ['TRXUSD', 'TRON', '트론', 0.28589, 0.36612, 27.19],
-  ['AVAXUSD', 'Avalanche', '아발란체', 5.96, 1.50475, 2.66],
-  ['LINKUSD', 'Chainlink', '체인링크', 7.95, 2.19893, 6.19],
-  ['DOTUSD', 'Polkadot', '폴카닷', 0.560282, 0.80399, 0.96],
-  ['LTCUSD', 'Litecoin', '라이트코인', 42.29, 0.16875, 3.3],
-  ['SHIBUSD', 'Shiba Inu', '시바이누', 0.00000323, 1.41666, 1.9],
-  ['UNIUSD', 'Uniswap', '유니스왑', 4.5, 2.62333, 2.72],
-  ['ATOMUSD', 'Cosmos', '코스모스', 0.973393, 2.92444, 0.53],
-  ['XLMUSD', 'Stellar', '스텔라', 0.119966, 4.91708, 4.29],
-  ['NEARUSD', 'NEAR Protocol', '니어', 2.26, 2.97201, 2.98],
-  ['APTUSD', 'Aptos', '앱토스', 0.355854, 3.6091, 0.32],
-  ['ARBUSD', 'Arbitrum', '아비트럼', 0.108004, 1.17098, 0.78],
-  ['ONDOUSD', 'Ondo', '온도', 0.163719, 0.85279, 0.8],
+  ['BTCUSD', 'Bitcoin', '비트코인', 50047, 1.12909, 1007.14],
+  ['ETHUSD', 'Ethereum', '이더리움', 1589.38, 1.31689, 194.44],
+  ['XRPUSD', 'XRP', '리플', 0.817528, 0.15807, 52.12],
+  ['BNBUSD', 'BNB', '바이낸스 코인', 467.07, 0.61461, 61.43],
+  ['SOLUSD', 'Solana', '솔라나', 61.24, -0.4453, 36.54],
+  ['DOGEUSD', 'Dogecoin', '도지코인', 0.050195, 0.04916, 7.89],
+  ['ADAUSD', 'Cardano', '카르다노', 0.130716, -0.33092, 4.92],
+  ['TRXUSD', 'TRON', '트론', 0.286207, 0.17191, 27.22],
+  ['AVAXUSD', 'Avalanche', '아발란체', 5.91, -0.67766, 2.64],
+  ['LINKUSD', 'Chainlink', '체인링크', 7.96, 0.09379, 6.19],
+  ['DOTUSD', 'Polkadot', '폴카닷', 0.55941, 0.01256, 0.96],
+  ['LTCUSD', 'Litecoin', '라이트코인', 42.15, -0.70321, 3.29],
+  ['SHIBUSD', 'Shiba Inu', '시바이누', 0.00000321, -0.53199, 1.89],
+  ['UNIUSD', 'Uniswap', '유니스왑', 4.49, -0.05939, 2.72],
+  ['ATOMUSD', 'Cosmos', '코스모스', 0.963109, -0.67046, 0.53],
+  ['XLMUSD', 'Stellar', '스텔라', 0.119148, -0.76994, 4.26],
+  ['NEARUSD', 'NEAR Protocol', '니어', 2.27, 0.36041, 2.99],
+  ['APTUSD', 'Aptos', '앱토스', 0.353197, -0.66112, 0.32],
+  ['ARBUSD', 'Arbitrum', '아비트럼', 0.10868, 0.51206, 0.78],
+  ['ONDOUSD', 'Ondo', '온도', 0.158537, -3.19521, 0.77],
 ];
 
 /* ---------- Brand colors for logo chips ---------- */
@@ -470,8 +470,8 @@ export const SNAPSHOT = {
   sentimentLabel: '예시 심리: 낙관',
   sentimentScore: 68, // 0-100, synthetic indicator
   asOfISO: US_ASOF_ISO,
-  cryptoAsOfISO: '2026-12-25T02:38:53.000Z',
-  cryptoAsOfLabelKo: '2026년 12월 25일 11:38 KST',
+  cryptoAsOfISO: '2026-12-26T02:26:54.000Z',
+  cryptoAsOfLabelKo: '2026년 12월 26일 11:26 KST',
   // KR equities and the KOSPI/KOSDAQ/KOSPI200/USD-KRW/VKOSPI benchmarks refreshed in this pass
   // are all one 2026-08-07 KRX session close (see universe.kr.ts's `KR_ASOF_ISO`) — a day after
   // the US anchor above, and (per the refresh research's multi-source corroboration) the same
@@ -479,5 +479,5 @@ export const SNAPSHOT = {
   // false precision of separate KR equity vs. KR index capture times.
   krAsOfISO: KR_ASOF_ISO,
   krAsOfLabelKo: '2026년 12월 24일 15:30 KST',
-  todayISO: '2026-12-25',
+  todayISO: '2026-12-26',
 };
